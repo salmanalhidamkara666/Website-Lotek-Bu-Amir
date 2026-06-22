@@ -1,0 +1,6 @@
+{
+  "name": "Lotek Bu Amir",
+  "description": "Website landing page profesional untuk kuliner legendaris Lotek Bu Amir di Sukabumi. Bumbu kacang medok, porsi melimpah, rasa tetap orisinal sejak dahulu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
